@@ -1,15 +1,24 @@
-# Market and Strategic Interaction in Network
+# CECS 427 - Graph Algorithms Assignment
 
-This project implements a market-clearing algorithm for a balanced bipartite market stored in GML format.
+**Team Members:**
+- Francisco Fausto - 032313032 
+- Tiffany Lin - 030451783
+
+## Project Description
+
+This Python application advances the concepts of Market and Strategic Interaction in Network by implementing a market-clearing algorithm for a balanced bipartite market stored in GML format.
+
+### DISCLAIMER
+
+Using Python 3.12.10 64 Bit from Microsoft Store for Windows. Code may not work on other Python versions or operating systems.
+
 
 ## Files
 
 - `market_strategy.py`: reads a market graph, computes the preferred-seller graph round by round, finds constricted sets, updates seller prices, and prints the final market-clearing matching.
 - `market.gml`: sample input graph you can use to test the program.
-- `requirements.txt`: Python dependencies used by the script.
 
-## Requirements
-
+## Required Libraries
 - Python 3.10+
 - `networkx`
 - `matplotlib`
@@ -17,10 +26,10 @@ This project implements a market-clearing algorithm for a balanced bipartite mar
 Install dependencies with:
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install networkx matplotlib
 ```
 
-## Input Format
+## Input Format (from assignment)
 
 The program expects a `.gml` file describing a balanced bipartite graph with `2n` nodes:
 
